@@ -8,7 +8,7 @@ public class YoungerAgeException extends RuntimeException {
 }
 class voting{
     public static void main(String[] args) {
-        System.out.println("Enter your age");
+        System.out.println("Enter your age = 23");
         int age = 19;
         if(age<18)
         {
