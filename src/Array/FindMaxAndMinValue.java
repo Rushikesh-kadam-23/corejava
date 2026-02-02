@@ -16,6 +16,6 @@ public class FindMaxAndMinValue {
             }
             System.out.println("maximum value is " + max);
             System.out.println("minimum value is " + min);
-        }
+    }
     }
 }

@@ -1,10 +1,5 @@
 package Inheritance;
 
-class car{
-    void diesel(){
-        System.out.println("diesel");
-    }
-}
 class ride extends car{
     void petrol(){
         System.out.println("petrol");

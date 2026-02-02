@@ -11,13 +11,12 @@ class Subtraction{
 }
 class Multiplication extends Addition{
     void multiplication(int a,int b){
-        System.out.println("multiplication is " + a * b);
+        System.out.println("multiplication is "  + a * b);
     }
 }
 class div extends Multiplication{
     void div(int a,int b){
         System.out.println("division is " + a / b);
-
     }
     void callAllmethods(){
         add(3,2);
